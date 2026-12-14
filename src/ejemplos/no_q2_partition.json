@@ -1,0 +1,79 @@
+{
+  "problema": "PARTITION",
+  "A": [
+    {
+      "nombre": "a1",
+      "terna": [
+        "w1",
+        "x1",
+        "y1"
+      ],
+      "tam": 1092,
+      "tam_decimal": "1092",
+      "tam_binario_zonas": "01 00 01 00 01 00"
+    },
+    {
+      "nombre": "a2",
+      "terna": [
+        "w2",
+        "x1",
+        "y2"
+      ],
+      "tam": 321,
+      "tam_decimal": "321",
+      "tam_binario_zonas": "00 01 01 00 00 01"
+    },
+    {
+      "nombre": "a3",
+      "terna": [
+        "w1",
+        "x2",
+        "y2"
+      ],
+      "tam": 1041,
+      "tam_decimal": "1041",
+      "tam_binario_zonas": "01 00 00 01 00 01"
+    },
+    {
+      "nombre": "b1",
+      "terna": null,
+      "tam": 3543,
+      "tam_decimal": "3543",
+      "tam_binario_zonas": "11 01 11 01 01 11"
+    },
+    {
+      "nombre": "b2",
+      "terna": null,
+      "tam": 3819,
+      "tam_decimal": "3819",
+      "tam_binario_zonas": "11 10 11 10 10 11"
+    }
+  ],
+  "suma_total": 9816,
+  "objetivo_mitad": 4908,
+  "parametros": {
+    "q": 2,
+    "k": 3,
+    "p": 2,
+    "zonas": [
+      "w1",
+      "w2",
+      "x1",
+      "x2",
+      "y1",
+      "y2"
+    ],
+    "bits_por_numero": 12,
+    "B": 1365,
+    "B_decimal": "1365",
+    "S": 2454,
+    "S_decimal": "2454"
+  },
+  "verificacion": {
+    "respuesta_3dm": false,
+    "emparejamiento_encontrado": null,
+    "respuesta_partition": false,
+    "A_prima_encontrado": null,
+    "respuestas_coinciden": true
+  }
+}

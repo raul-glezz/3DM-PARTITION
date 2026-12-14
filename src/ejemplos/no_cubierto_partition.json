@@ -1,0 +1,33 @@
+{
+  "problema": "PARTITION",
+  "A": [
+    {
+      "nombre": "c1",
+      "terna": null,
+      "tam": 1,
+      "tam_decimal": "1",
+      "tam_binario_zonas": "1"
+    },
+    {
+      "nombre": "c2",
+      "terna": null,
+      "tam": 2,
+      "tam_decimal": "2",
+      "tam_binario_zonas": "10"
+    }
+  ],
+  "suma_total": 3,
+  "objetivo_mitad": 1,
+  "parametros": {
+    "q": 2,
+    "k": 2,
+    "caso_degenerado": "Elementos sin ninguna terna: ['y2']; no existe emparejamiento"
+  },
+  "verificacion": {
+    "respuesta_3dm": false,
+    "emparejamiento_encontrado": null,
+    "respuesta_partition": false,
+    "A_prima_encontrado": null,
+    "respuestas_coinciden": true
+  }
+}

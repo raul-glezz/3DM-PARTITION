@@ -1,0 +1,114 @@
+{
+  "problema": "PARTITION",
+  "A": [
+    {
+      "nombre": "a1",
+      "terna": [
+        "w1",
+        "x1",
+        "y1"
+      ],
+      "tam": 33288,
+      "tam_decimal": "33288",
+      "tam_binario_zonas": "001 000 001 000 001 000"
+    },
+    {
+      "nombre": "a2",
+      "terna": [
+        "w1",
+        "x2",
+        "y2"
+      ],
+      "tam": 32833,
+      "tam_decimal": "32833",
+      "tam_binario_zonas": "001 000 000 001 000 001"
+    },
+    {
+      "nombre": "a3",
+      "terna": [
+        "w2",
+        "x2",
+        "y2"
+      ],
+      "tam": 4161,
+      "tam_decimal": "4161",
+      "tam_binario_zonas": "000 001 000 001 000 001"
+    },
+    {
+      "nombre": "a4",
+      "terna": [
+        "w2",
+        "x1",
+        "y2"
+      ],
+      "tam": 4609,
+      "tam_decimal": "4609",
+      "tam_binario_zonas": "000 001 001 000 000 001"
+    },
+    {
+      "nombre": "b1",
+      "terna": null,
+      "tam": 112333,
+      "tam_decimal": "112333",
+      "tam_binario_zonas": "011 011 011 011 001 101"
+    },
+    {
+      "nombre": "b2",
+      "terna": null,
+      "tam": 112340,
+      "tam_decimal": "112340",
+      "tam_binario_zonas": "011 011 011 011 010 100"
+    }
+  ],
+  "suma_total": 299564,
+  "objetivo_mitad": 149782,
+  "parametros": {
+    "q": 2,
+    "k": 4,
+    "p": 3,
+    "zonas": [
+      "w1",
+      "w2",
+      "x1",
+      "x2",
+      "y1",
+      "y2"
+    ],
+    "bits_por_numero": 18,
+    "B": 37449,
+    "B_decimal": "37449",
+    "S": 74891,
+    "S_decimal": "74891"
+  },
+  "certificado": {
+    "A_prima": [
+      "a1",
+      "a3",
+      "b1"
+    ],
+    "suma_A_prima": 149782,
+    "es_particion_valida": true
+  },
+  "verificacion": {
+    "respuesta_3dm": true,
+    "emparejamiento_encontrado": [
+      [
+        "w1",
+        "x1",
+        "y1"
+      ],
+      [
+        "w2",
+        "x2",
+        "y2"
+      ]
+    ],
+    "respuesta_partition": true,
+    "A_prima_encontrado": [
+      "a1",
+      "a3",
+      "b1"
+    ],
+    "respuestas_coinciden": true
+  }
+}

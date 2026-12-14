@@ -1,0 +1,147 @@
+{
+  "problema": "PARTITION",
+  "A": [
+    {
+      "nombre": "a1",
+      "terna": [
+        "w1",
+        "x1",
+        "y2"
+      ],
+      "tam": 16809992,
+      "tam_decimal": "16809992",
+      "tam_binario_zonas": "001 000 000 001 000 000 000 001 000"
+    },
+    {
+      "nombre": "a2",
+      "terna": [
+        "w1",
+        "x2",
+        "y1"
+      ],
+      "tam": 16781376,
+      "tam_decimal": "16781376",
+      "tam_binario_zonas": "001 000 000 000 001 000 001 000 000"
+    },
+    {
+      "nombre": "a3",
+      "terna": [
+        "w2",
+        "x3",
+        "y3"
+      ],
+      "tam": 2097665,
+      "tam_decimal": "2097665",
+      "tam_binario_zonas": "000 001 000 000 000 001 000 000 001"
+    },
+    {
+      "nombre": "a4",
+      "terna": [
+        "w2",
+        "x1",
+        "y1"
+      ],
+      "tam": 2129984,
+      "tam_decimal": "2129984",
+      "tam_binario_zonas": "000 001 000 001 000 000 001 000 000"
+    },
+    {
+      "nombre": "a5",
+      "terna": [
+        "w3",
+        "x2",
+        "y1"
+      ],
+      "tam": 266304,
+      "tam_decimal": "266304",
+      "tam_binario_zonas": "000 000 001 000 001 000 001 000 000"
+    },
+    {
+      "nombre": "a6",
+      "terna": [
+        "w3",
+        "x3",
+        "y2"
+      ],
+      "tam": 262664,
+      "tam_decimal": "262664",
+      "tam_binario_zonas": "000 000 001 000 000 001 000 001 000"
+    },
+    {
+      "nombre": "a7",
+      "terna": [
+        "w1",
+        "x3",
+        "y3"
+      ],
+      "tam": 16777729,
+      "tam_decimal": "16777729",
+      "tam_binario_zonas": "001 000 000 000 000 001 000 000 001"
+    },
+    {
+      "nombre": "b1",
+      "terna": null,
+      "tam": 91077467,
+      "tam_decimal": "91077467",
+      "tam_binario_zonas": "101 011 011 011 011 101 101 011 011"
+    },
+    {
+      "nombre": "b2",
+      "terna": null,
+      "tam": 74299675,
+      "tam_decimal": "74299675",
+      "tam_binario_zonas": "100 011 011 011 011 100 100 011 011"
+    }
+  ],
+  "suma_total": 220502856,
+  "objetivo_mitad": 110251428,
+  "parametros": {
+    "q": 3,
+    "k": 7,
+    "p": 3,
+    "zonas": [
+      "w1",
+      "w2",
+      "w3",
+      "x1",
+      "x2",
+      "x3",
+      "y1",
+      "y2",
+      "y3"
+    ],
+    "bits_por_numero": 27,
+    "B": 19173961,
+    "B_decimal": "19173961",
+    "S": 55125714,
+    "S_decimal": "55125714"
+  },
+  "verificacion": {
+    "respuesta_3dm": true,
+    "emparejamiento_encontrado": [
+      [
+        "w1",
+        "x1",
+        "y2"
+      ],
+      [
+        "w2",
+        "x3",
+        "y3"
+      ],
+      [
+        "w3",
+        "x2",
+        "y1"
+      ]
+    ],
+    "respuesta_partition": true,
+    "A_prima_encontrado": [
+      "a1",
+      "a3",
+      "a5",
+      "b1"
+    ],
+    "respuestas_coinciden": true
+  }
+}
